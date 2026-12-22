@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.1.3-beta] - 2026-12-23
+
+### Added
+- (2026-12-23) Tools > DDevExtensions > User Guide opens this guide from the IDE.  The installer puts it beside the plug-in and unblocks it, so its pages are no longer empty.
+
 ## [4.0.3-beta] - 2026-12-23
 
 ### Changed
