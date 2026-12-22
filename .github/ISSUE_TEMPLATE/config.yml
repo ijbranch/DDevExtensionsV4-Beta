@@ -1,0 +1,2 @@
+# Anything that is not a fault, such as asking for source files, goes into a blank issue
+blank_issues_enabled: true

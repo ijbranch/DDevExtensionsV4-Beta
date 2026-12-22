@@ -1,0 +1,54 @@
+name: Report a problem
+description: Something in DDevExtensions does not work, or Delphi shows an error with it.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying the beta.  Issues are public: please leave out passwords, customer names and code you may not share.
+        Some features work only in the 32-bit IDE: see [Known limits](https://github.com/ijbranch/DDevExtensionsV4-Beta#known-limits) first.
+  - type: input
+    id: version
+    attributes:
+      label: DDevExtensions version
+      description: From Tools > DDevExtensions > About, with the build number.
+      placeholder: 4.0.0.0 Beta
+    validations:
+      required: true
+  - type: dropdown
+    id: ide
+    attributes:
+      label: Which IDE?
+      options:
+        - 32-bit
+        - 64-bit
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: IDE build number
+      description: From Help > About in Delphi.
+      placeholder: 37.0.60952
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do?
+      description: The steps, one per line, so that it can be repeated.
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What did you see, and what did you expect?
+      description: Copy the exact text of any error message.  A picture helps.
+    validations:
+      required: true
+  - type: textarea
+    id: others
+    attributes:
+      label: Other plug-ins in the IDE
+      description: Such as CnPack, GExperts or MMX.  Leave it empty if there are none.
