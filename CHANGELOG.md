@@ -1,20 +1,27 @@
 # Changelog
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+What changed in each beta of DDevExtensions 4, for the people who use it.
 
-## [In-Service]
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [4.0.1-beta] - 2026-12-23
 
-### Changed
-- (2026-12-23) The start-up screen and the About box now show which build is running, such as 4.0.1.0 Beta; before, every build said 4.0.0.0.  The installer is now the 32-bit one, which finds installed IDEs more reliably.
+### Fixed
+- (2026-12-23) The start-up screen and the About box show which build is running, such as 4.0.1.0 Beta.  Before, every build said 4.0.0.0.
+- (2026-12-23) The installer is the 32-bit one again, which finds installed IDEs more reliably.
 
 ## [4.0.0-beta] - 2026-12-23
 
+The first public beta of version 4, for the 32-bit and the 64-bit IDE of Delphi 13.  These are the main changes since version 3.
+
 ### Added
-- (2026-12-23) **User guide, and download links in the README** - the guide can be read here, and is a Windows help file on the release page; the zip is unchanged. - `Users Guide.md`, `Help/Images`, `README.md`
-- (2026-12-23) **First public beta, 4.0.0 Beta** - the plug-in for the 32-bit and the 64-bit IDE of Delphi 13, and its installer. - `README.md`, `LICENSE`
+- (2026-12-23) From Jeremy North's XE Plus Pack and Plus Pack: Activate Project, File Actions, Smart Desktop, Visual Forms, Console, Code Template Wizard, Watch Property Groups, Bookmark Guide, Action Hints, Debug Visualizer Wizard, Form Mouse Scroll, Export Options and Structure View collapse.
+- (2026-12-23) Build Statistics works in the 64-bit IDE.
+- (2026-12-23) The Tools menu items have icons.
+- (2026-12-23) A user guide, to read here or as a Windows help file.
 
 ### Changed
-- (2026-12-23) The README inside the zip is the current one, with the note that there is no source code here at the moment.  The plug-in itself is unchanged.
-- (2026-12-23) **The README says plainly that there is no source code here at the moment** - `README.md`
+- (2026-12-23) All options are in the IDE's own Tools > Options, under Third Party > DDevExtensions.
+
+### Removed
+- (2026-12-23) Support for Delphi 12 and older: stay with version 3 there.

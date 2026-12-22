@@ -6,6 +6,7 @@
 
 **Download: [DDevExtensions-4.0.1-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.1-beta/DDevExtensions-4.0.1-Beta.zip)** ( the plug-in and its installer )  
 **User guide: [read it here](Users%20Guide.md)**, or download it as a Windows help file: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.1-beta/DDevExtensions-User-Guide.chm) ( see [Reading the user guide](#reading-the-user-guide) )  
+**What's changed: [CHANGELOG](CHANGELOG.md)**  
 Everything is on the [release page](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/tag/v4.0.1-beta).
 
 DDevExtensions adds tools to the Delphi 13 IDE: code checks, faster navigation, build helpers, form designer helpers,
