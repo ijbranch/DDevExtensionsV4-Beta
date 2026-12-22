@@ -2,7 +2,7 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [In-Service]
 
 ### Changed
 - (2026-12-23) **The README says plainly that there is no source code here at the moment** - `README.md`
