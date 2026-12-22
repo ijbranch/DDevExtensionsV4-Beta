@@ -1,5 +1,9 @@
 # DDevExtensions V4 Beta
 
+> **There is NO source code here at the moment.**  This repository offers only the compiled plug-in ( DLLs ), its installer
+> ( EXE ) and the user guide.  The "Source code" archives on the release page are added by GitHub itself and hold only
+> these pages.  See [Source code](#source-code).
+
 **Download: [DDevExtensions-4.0.0-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.0-beta/DDevExtensions-4.0.0-Beta.zip)** ( the plug-in and its installer )  
 **User guide: [read it here](Users%20Guide.md)**, or download it as a Windows help file: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.0-beta/DDevExtensions-User-Guide.chm) ( see [Reading the user guide](#reading-the-user-guide) )  
 Everything is on the [release page](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/tag/v4.0.0-beta).
@@ -9,8 +13,6 @@ debugger windows and wizards.  It works in both the 32-bit and the 64-bit IDE.
 
 **This is a beta, version 4.0.0 Beta.**  It is a best effort, with no guarantees: use it at your own risk.  Most of it is
 well tried, but some features are new.
-
-This repository offers the compiled plug-in, its installer and the user guide, not the source ( see [Source code](#source-code) ).
 
 ## What you need
 
@@ -85,6 +87,8 @@ Two parts are the work of Jeremy North ( JED Software ), remain his copyright an
 the timer and the dockable window base that some of the tools use.
 
 ### Source code
+
+The source of version 4 is not published at the moment.
 
 The source of every file covered by the Mozilla licences is available free of charge: open an issue in this repository
 asking for it.  The complete source of version 3 is at https://github.com/ijbranch/DDevExtensionsV3.
