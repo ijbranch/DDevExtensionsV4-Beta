@@ -6,7 +6,8 @@ debugger windows and wizards.  It works in both the 32-bit and the 64-bit IDE.
 This guide is for anyone using it.  For how it is built, its settings files and its code, see `Help.md`.  For what
 changed in each version, see `CHANGELOG.md`.
 
-**This is a beta of version 4.**  The IDE's start-up screen and Help > About show it as **DDevExtensions 4.0.0.0 Beta**.
+**This is a beta of version 4.**  The IDE's start-up screen and Help > About show its version, such as
+**DDevExtensions 4.0.1.7 Beta**.  The last number tells one build from the next, so give all four when you report a problem.
 Most of it is well tried, but some features are new; if something looks wrong, see
 [When something goes wrong](#when-something-goes-wrong).
 

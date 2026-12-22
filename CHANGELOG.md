@@ -4,6 +4,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [In-Service]
 
+## [4.0.1-beta] - 2026-12-23
+
+### Changed
+- (2026-12-23) The start-up screen and the About box now show which build is running, such as 4.0.1.0 Beta; before, every build said 4.0.0.0.  The installer is now the 32-bit one, which finds installed IDEs more reliably.
+
 ## [4.0.0-beta] - 2026-12-23
 
 ### Added
