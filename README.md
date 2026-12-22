@@ -40,8 +40,11 @@ After a start of the IDE the tools are in **Tools > DDevExtensions**, and the op
 
 ## Reading the user guide
 
-Every feature is described in the user guide, with pictures: `DDevExtensions-User-Guide.chm`, a Windows help file.  It is
-in the zip, and also a download of its own.
+Every feature is described in the user guide, with pictures.  Once DDevExtensions is installed, open it in the IDE:
+**Tools > DDevExtensions > User Guide**.
+
+To read it before you install, open `DDevExtensions-User-Guide.chm`, a Windows help file.  It is in the zip, and also a
+download of its own.
 
 **If you see the contents list but every page is empty,** Windows has blocked the file because it came from the Internet.
 Close it, right-click it, choose **Properties**, tick **Unblock**, click **OK** and open it again.  A guide extracted from
