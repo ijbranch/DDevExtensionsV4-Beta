@@ -7,7 +7,7 @@ This guide is for anyone using it.  For how it is built, its settings files and 
 changed in each version, see `CHANGELOG.md`.
 
 **This is a beta of version 4.**  The IDE's start-up screen and Help > About show its version, such as
-**DDevExtensions 4.0.1.7 Beta**.  The last number tells one build from the next, so give all four when you report a problem.
+**DDevExtensions 4.0.2.7 Beta**.  The last number tells one build from the next, so give all four when you report a problem.
 Most of it is well tried, but some features are new; if something looks wrong, see
 [When something goes wrong](#when-something-goes-wrong).
 
@@ -325,7 +325,7 @@ Finds procedures, functions and fields in your project that nothing uses.
 6. Filter by **Type** and **Scope** (private, protected, public, unit, interface).
 7. Click **Export CSV...** to save the list.
 
-**What counts as unused:** a name that appears nowhere in the project (other units, the project file, include files and forms all count).  The tool leaves out things that can be used without being named: virtual and overridden methods, abstract methods, constructors and destructors, event handlers, published members, message handlers, members with attributes, and interface implementations.  When a class uses an interface that your project does not declare, the tool cannot know which of its methods the interface needs, so it lists none of them.
+**What counts as unused:** a name that appears nowhere in the project (other units, the project file, include files and forms all count).  The tool leaves out things that can be used without being named: virtual and overridden methods, abstract methods, constructors and destructors, event handlers, published members, message handlers, members with attributes, interface implementations, and the methods an interface declares.  When a class uses an interface that your project does not declare, the tool cannot know which of its methods the interface needs, so it lists none of them.
 
 **Options:**
 
@@ -816,7 +816,7 @@ Replaces the IDE's Use Unit dialog with a faster one that lists the units of you
 
 1. Open the dialog.  It is titled "Find Unit-File..." and lists the units with their Unit name, Form and Filename.
 2. Type part of a name in the filter box to narrow the list.  `*` stands for any characters and `?` for exactly one; a dot at the end means the end of the name, so `utils.` finds SysUtils.  The two drop-down lists beside it limit the search to one column ("All columns" is the default) and to one folder ("All directories" is the default).
-3. Select one or more units and click "Use Unit".  The units are added to the `uses` clause of the unit you are editing.  The box "Add to implementation uses list (Shift)" chooses the section.  Holding Shift while you choose unticks it for that one time, so the units go into the interface section; Shift+Enter does the same.
+3. Select one or more units and click "Use Unit".  The units are added to the `uses` clause of the unit you are editing.  The box "Add to implementation uses list (Shift)" chooses the section.  Holding Shift while you choose unticks it for that one time, so the units go into the interface section; Shift+Enter and Shift+click on "Use Unit" do the same.  In a read-only unit nothing is changed, and you are told.
 4. "Open (Ctrl+Enter)" opens the selected unit in the editor instead.
 
 You can also collect units first: press the Insert key or drag a unit into the lower list ("Use the [Insert] key or Drag&Drop to add units to the list"), then use them all together.  Right-click a unit for "Open in editor" and "Add to Insert List"; right-click the lower list for "Remove from Insert List" and "Clear Insert List".  A toolbar button exports the list to Excel.
@@ -1495,7 +1495,7 @@ Sets version numbers, the other version details and the main icon for many proje
 3. Leave **Apply VersionInfo to all platforms** ticked to change every platform, or untick it for the active platform only.
 4. Use the three tabs:
    - **Set Versioninfo:** type a value (file version, build, product version, product name, company, copyright and so on) and click the **Apply to all** button beside it.  Only that one value is written.  For Original Filename, **Apply to this** writes your text to one project, and **Auto set to all** gives each project the name of its own built file.
-   - **Increment Versioninfo:** tick the parts to raise (major, minor, release, build), say whether the lower parts go back to zero, and click **Execute**.
+   - **Increment Versioninfo:** tick the parts to raise (major, minor, release, build), say whether the lower parts go back to zero, and click **Execute**.  The fields on the first tab then show the new numbers.
    - **Change Main Icon:** load an icon and apply it to the projects.  It is used for every configuration and platform, also in projects without version information, and you are told how many projects changed.
 5. Click **Close**.
 
@@ -1542,7 +1542,7 @@ Watches your project folders and quietly reloads in the IDE any file that anothe
 
 #### Using it
 
-It needs nothing from you.  Open a project.  When a file of one of its units changes on disk, the IDE reloads it.  By default a balloon notification names the files that were refreshed, up to five, with a count for the rest.  It watches the folder of every unit in your open projects, not only the project folder.
+It needs nothing from you.  Open a project.  When a file of one of its units changes on disk, the IDE reloads it.  By default a balloon notification names the files that were refreshed, up to five, with a count for the rest.  It watches the folder of every unit in your open projects, not only the project folder.  While a dialog is open, nothing is reloaded; that happens when you close it.
 
 Typical uses:
 
@@ -1756,9 +1756,10 @@ If you are hitting the compiler's command-line limit, variables will not help.  
 
 **Safety:**
 
-- Every changed value is backed up first into the same history as the IDE Path Sorter, with a "Before compaction" description.  Use the Path Sorter's Restore to roll back.  "Before compaction" backups are never trimmed.
+- Every changed value is backed up first into the same history as the IDE Path Sorter, with a "Before compaction" description.  Use the Path Sorter's Restore to roll back.  "Before compaction" backups are never trimmed.  If the history file is damaged, it is set aside, a new one is started, and a message says where the old one is.
 - Apply is all or nothing.  If a value changed since you pressed Analyse, or any step fails, everything written is undone and you are told.
 - An entry that uses a variable the 32-bit and the 64-bit IDE define differently (or only one of them defines) is **divergent**: it is reported, but never removed, rewritten or counted as a duplicate, because it may still work in the other IDE.  `$(ProgramFiles)` and `$(CommonProgramFiles)` are always treated this way.  The way to fix such an entry is to define the variable for both IDEs, which Apply does for every variable it creates.
+- A Windows environment variable is used in a path only when its value is the same now as when Delphi started.
 - Entries written as relative paths are left alone.
 - An entry whose variable leads to `$(Platform)`, `$(Config)` or `$(LangDir)` is left alone, because only a build knows those values.  So is one that uses an IDE folder whose value is not known.
 
@@ -1875,7 +1876,7 @@ Saves every DDevExtensions option to one file, and reads such a file back: to se
 
 #### Exporting
 
-1. Choose **Export...**.
+1. Press **Save** first if you have changed options on other pages: an export holds the options as last saved.  Then choose **Export...**.
 2. Tick **Include the Library Path Sorter's backup history** if you want that history in the file too.
 3. Name the file (it suggests "DDevExtensions settings" and today's date; it is a zip file) and save it.
 
@@ -1891,7 +1892,8 @@ The file holds every feature's options, the Dependency Viewer's layer configurat
 Before anything is written, the settings you were using are saved as an export of their own, in `%APPDATA%\DDevExtensions\Backups`, named "Before import" with the date.  To undo an import, import that file, with **Include the Library Path Sorter's backup history** ticked.  When your settings could not be read, their files are copied as they are into a "Before import" folder instead; so an import also repairs damaged settings.
 
 - An export made without a layer configuration removes this machine's layer configuration.  The question before the import says so.
-- Until Delphi restarts, DDevExtensions saves no settings at all, so that nothing it still holds in memory writes the old values over the imported ones.  A change you make in that time is not kept; the layer configuration and the Library Path Sorter say so.
+- When the import fails before your settings are replaced, the message says that they were not changed, and DDevExtensions goes on as before.
+- After an import, until Delphi restarts, DDevExtensions saves no settings at all, so that nothing it still holds in memory writes the old values over the imported ones.  A change you make in that time is not kept; the layer configuration and the Library Path Sorter say so.
 - A file written by another Delphi version is accepted: an option this version does not have is ignored.
 
 **When something looks wrong:**

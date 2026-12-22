@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.0.2-beta] - 2026-12-23
+
+### Fixed
+- (2026-12-23) Please update: a full check of the plug-in found and fixed several faults.  Console: Enter runs what you typed, not an older command that starts the same way.  Dead Code Detector: it no longer lists the methods an interface declares, which must not be deleted.  Unused Unit Detector and Decirculariser: a unit that includes a file in its implementation is kept.  Tab: in the 64-bit IDE it expands code templates again.  Set Versioninfo: the new numbers show after Execute.  External Mod Monitor: it waits while a dialog is open.  Also put right: Find Unit and Use Unit, IDE Path Compactor, Export Options, Watch Property Groups, File Actions and the installer.
+
 ## [4.0.1-beta] - 2026-12-23
 
 ### Fixed
