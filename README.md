@@ -4,8 +4,8 @@
 > ( EXE ) and the user guide as a Windows help file.  The "Source code" archives on the release page are added by GitHub itself and hold only
 > these pages.  See [Source code](#source-code).
 
-**Download: [DDevExtensions-4.0.3-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.3-beta/DDevExtensions-4.0.3-Beta.zip)** ( the plug-in and its installer )  
-**User guide: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.3-beta/DDevExtensions-User-Guide.chm)** ( a Windows help file, see [Reading the user guide](#reading-the-user-guide) )  
+**Download: [DDevExtensions-4.0.3-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.3-beta/DDevExtensions-4.0.3-Beta.zip)** ( the plug-in, its installer and the user guide )  
+**User guide on its own: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.3-beta/DDevExtensions-User-Guide.chm)** ( a Windows help file, see [Reading the user guide](#reading-the-user-guide) )  
 **What's changed: [CHANGELOG](CHANGELOG.md)**  
 Everything is on the [release page](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/tag/v4.0.3-beta).
 
@@ -24,7 +24,7 @@ well tried, but some features are new.
 ## Install or update
 
 1. Download [DDevExtensions-4.0.3-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.3-beta/DDevExtensions-4.0.3-Beta.zip).
-2. Right-click the zip, choose **Properties**, tick **Unblock** if it is there, and click **OK**.
+2. Right-click the zip, choose **Properties**, tick **Unblock** if it is there, and click **OK**.  Do this before you extract it, or the user guide shows empty pages.
 3. Extract every file into one folder.
 4. Close every Delphi IDE.
 5. Run `DDevExtensionsReg.exe`, tick the IDEs you want and click **Install**.
@@ -40,8 +40,13 @@ After a start of the IDE the tools are in **Tools > DDevExtensions**, and the op
 
 ## Reading the user guide
 
-Every feature is described in the user guide, with pictures.  It is a Windows help file on the release page.  Windows blocks a help file that came from the Internet, and its pages then stay empty: right-click `DDevExtensions-User-Guide.chm`, choose **Properties**, tick **Unblock** and click **OK** before
-you open it.  Keep it on a local drive, because Windows does not show help files from a network folder.
+Every feature is described in the user guide, with pictures: `DDevExtensions-User-Guide.chm`, a Windows help file.  It is
+in the zip, and also a download of its own.
+
+**If you see the contents list but every page is empty,** Windows has blocked the file because it came from the Internet.
+Close it, right-click it, choose **Properties**, tick **Unblock**, click **OK** and open it again.  A guide extracted from
+a zip that you unblocked first ( step 2 above ) opens without this.  Keep it on a local drive, because Windows does not
+show help files from a network folder.
 
 ## Remove
 
