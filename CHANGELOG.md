@@ -9,6 +9,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 - (2026-12-23) The user guide is now offered as the Windows help file only; its pages and pictures are no longer in this repository.
 
+### Fixed
+- (2026-12-23) Disable Source Formatter hotkey and Disable Package Cache now work in Delphi 13, where they did nothing.  The guide now says that the PixelsPerInch option covers data modules only: forms keep theirs, because they are scaled from it.
+
 ## [4.0.2-beta] - 2026-12-23
 
 ### Fixed
