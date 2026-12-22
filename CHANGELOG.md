@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [In-Service]
 
 ### Changed
+- (2026-12-23) The README inside the zip is the current one, with the note that there is no source code here at the moment.  The plug-in itself is unchanged.
 - (2026-12-23) **The README says plainly that there is no source code here at the moment** - `README.md`
 
 ## [4.0.0-beta] - 2026-12-23
