@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.0.3-beta] - 2026-12-23
+
+### Changed
+- (2026-12-23) The user guide is now offered as the Windows help file only; its pages and pictures are no longer in this repository.
+
 ## [4.0.2-beta] - 2026-12-23
 
 ### Fixed

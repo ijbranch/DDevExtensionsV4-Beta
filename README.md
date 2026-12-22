@@ -1,11 +1,11 @@
 # DDevExtensions V4 Beta
 
 > **There is NO source code here at the moment.**  This repository offers only the compiled plug-in ( DLLs ), its installer
-> ( EXE ) and the user guide.  The "Source code" archives on the release page are added by GitHub itself and hold only
+> ( EXE ) and the user guide as a Windows help file.  The "Source code" archives on the release page are added by GitHub itself and hold only
 > these pages.  See [Source code](#source-code).
 
 **Download: [DDevExtensions-4.0.2-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.2-beta/DDevExtensions-4.0.2-Beta.zip)** ( the plug-in and its installer )  
-**User guide: [read it here](Users%20Guide.md)**, or download it as a Windows help file: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.2-beta/DDevExtensions-User-Guide.chm) ( see [Reading the user guide](#reading-the-user-guide) )  
+**User guide: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.0.2-beta/DDevExtensions-User-Guide.chm)** ( a Windows help file, see [Reading the user guide](#reading-the-user-guide) )  
 **What's changed: [CHANGELOG](CHANGELOG.md)**  
 Everything is on the [release page](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/tag/v4.0.2-beta).
 
@@ -40,8 +40,7 @@ After a start of the IDE the tools are in **Tools > DDevExtensions**, and the op
 
 ## Reading the user guide
 
-Every feature is described in the [Users Guide](Users%20Guide.md), with pictures.  The same guide is on the release page as
-a Windows help file.  Windows blocks a help file that came from the Internet, and its pages then stay empty: right-click `DDevExtensions-User-Guide.chm`, choose **Properties**, tick **Unblock** and click **OK** before
+Every feature is described in the user guide, with pictures.  It is a Windows help file on the release page.  Windows blocks a help file that came from the Internet, and its pages then stay empty: right-click `DDevExtensions-User-Guide.chm`, choose **Properties**, tick **Unblock** and click **OK** before
 you open it.  Keep it on a local drive, because Windows does not show help files from a network folder.
 
 ## Remove
