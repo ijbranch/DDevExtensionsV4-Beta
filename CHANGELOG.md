@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [4.0.3-beta] - 2026-12-23
 
 ### Changed
+- (2026-12-23) The user guide is now in the zip with the plug-in.  Unblock the zip in its Properties before you extract it, and the guide opens normally.
 - (2026-12-23) The user guide is now offered as the Windows help file only; its pages and pictures are no longer in this repository.
 
 ### Fixed
