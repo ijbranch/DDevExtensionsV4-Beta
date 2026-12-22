@@ -4,6 +4,15 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.3.3-beta] - 2026-12-23
+
+### Added
+- (2026-12-23) The zip now holds this changelog and the third-party notices.  The front page lists the known limits, and a form helps you report a problem.
+- (2026-12-23) Press F1 in a DDevExtensions window or options page to open the user guide at the section about it.
+
+### Removed
+- (2026-12-23) The option Disable Package Cache: Delphi 13 starts without that cache unless its own registry setting says otherwise.
+
 ## [4.1.3-beta] - 2026-12-23
 
 ### Added
