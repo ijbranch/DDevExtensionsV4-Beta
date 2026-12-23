@@ -4,6 +4,21 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.6-beta] - 2026-12-23
+
+### Fixed
+- (2026-12-23) Installer: when one of the two IDEs cannot be offered, it now says which one and why.
+- (2026-12-23) User Guide: the order of the two Home key presses, and where the section toggle lands, are now described correctly.
+- (2026-12-23) Keys: Esc cancels or closes the Parallel Build All window, Enter no longer closes the Dependency Viewer, and buttons no longer share a shortcut letter.
+- (2026-12-23) IDE Path Sorter: a network computer that does not answer no longer delays the list once for every path on it.  IDE Path Compactor: it no longer asks to apply when nothing is left to do.
+- (2026-12-23) Code Style Checker: three wrong unit-name suggestions corrected.
+- (2026-12-23) Visual Forms: a full disk can no longer replace a good picture with a damaged one.
+- (2026-12-23) Find Unit / Use Unit: resource scripts and text files are no longer written into the uses clause.
+- (2026-12-23) Console: Run in Console names a working directory that does not exist, instead of using another folder.
+- (2026-12-23) Options: when settings cannot be saved until the IDE is restarted, for example after an import, you are now told.
+- (2026-12-23) Set Versioninfo: a number that cannot be used is refused, not replaced by another one, and you are told when there was nothing to change.
+- (2026-12-23) Closing a Code Analysis, Decirculariser or Dependency Viewer window during a scan now stops the scan and closes the window; the close used to be ignored.
+
 ## [4.4.4-beta] - 2026-12-23
 
 ### Fixed
