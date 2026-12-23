@@ -4,6 +4,13 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.9-beta] - 2026-12-24
+
+### Fixed
+- (2026-12-24) File Actions: Read Only on a project's source file no longer throws away Project Options you have not saved yet.
+- (2026-12-24) Set Versioninfo: applying or increasing a version no longer gives the Debug and Release settings their own copies of version details they share.  Copies made by an earlier version stay until you remove them in Project Options.
+- (2026-12-24) IDE Path Compactor: Apply no longer refuses with "close the Options dialog" when it is only a unit with "Options" in its name that is open.
+
 ## [4.4.8-beta] - 2026-12-24
 
 ### Fixed
