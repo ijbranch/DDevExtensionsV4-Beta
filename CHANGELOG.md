@@ -4,6 +4,13 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.10-beta] - 2026-12-24
+
+### Fixed
+- (2026-12-24) A file with a very long path ( 219 to 259 characters ) could not be saved by the features that write files.
+- (2026-12-24) Code Template Wizard: saving an edited template under a new name dropped comments and unknown settings without a word.  They are listed first now, and nothing is saved until you say Yes.
+- (2026-12-24) Parallel Build All could run EurekaLog on an exe from an earlier build and report the project as done.  It now reports such a project as failed.
+
 ## [4.4.9-beta] - 2026-12-24
 
 ### Fixed
