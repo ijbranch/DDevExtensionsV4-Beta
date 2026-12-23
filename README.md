@@ -4,15 +4,15 @@
 > ( EXE ) and the user guide as a Windows help file.  The "Source code" archives on the release page are added by GitHub itself and hold only
 > these pages.  See [Source code](#source-code).
 
-**Download: [DDevExtensions-4.3.3-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.3.3-beta/DDevExtensions-4.3.3-Beta.zip)** ( the plug-in, its installer and the user guide )  
-**User guide on its own: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.3.3-beta/DDevExtensions-User-Guide.chm)** ( a Windows help file, see [Reading the user guide](#reading-the-user-guide) )  
+**Download: [DDevExtensions-4.4.3-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.4.3-beta/DDevExtensions-4.4.3-Beta.zip)** ( the plug-in, its installer and the user guide )  
+**User guide on its own: [DDevExtensions-User-Guide.chm](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.4.3-beta/DDevExtensions-User-Guide.chm)** ( a Windows help file, see [Reading the user guide](#reading-the-user-guide) )  
 **What's changed: [CHANGELOG](CHANGELOG.md)**  
-Everything is on the [release page](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/tag/v4.3.3-beta).
+Everything is on the [release page](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/tag/v4.4.3-beta).
 
 DDevExtensions adds tools to the Delphi 13 IDE: code checks, faster navigation, build helpers, form designer helpers,
 debugger windows and wizards.  It works in both the 32-bit and the 64-bit IDE.
 
-**This is a beta, version 4.3.3 Beta.**  It is a best effort, with no guarantees: use it at your own risk.  Most of it is
+**This is a beta, version 4.4.3 Beta.**  It is a best effort, with no guarantees: use it at your own risk.  Most of it is
 well tried, but some features are new.
 
 ## What you need
@@ -23,13 +23,13 @@ well tried, but some features are new.
 
 ## Install or update
 
-1. Download [DDevExtensions-4.3.3-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.3.3-beta/DDevExtensions-4.3.3-Beta.zip).
+1. Download [DDevExtensions-4.4.3-Beta.zip](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.4.3-beta/DDevExtensions-4.4.3-Beta.zip).
 2. Right-click the zip, choose **Properties**, tick **Unblock** if it is there, and click **OK**.  Do this before you extract it, or the user guide shows empty pages.
 3. Extract every file into one folder.
 4. Close every Delphi IDE.
 5. Run `DDevExtensionsReg.exe`, tick the IDEs you want and click **Install**.
 
-The files are not digitally signed, so Windows may show a warning when you start the installer.  [SHA256SUMS.txt](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.3.3-beta/SHA256SUMS.txt)
+The files are not digitally signed, so Windows may show a warning when you start the installer.  [SHA256SUMS.txt](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases/download/v4.4.3-beta/SHA256SUMS.txt)
 lets you check your downloads.
 
 The files are copied to `%APPDATA%\DDevExtensions`.  Your settings are kept when you update, from V3 as well.  V3 and V4

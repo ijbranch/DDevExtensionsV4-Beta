@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.3-beta] - 2026-12-23
+
+### Fixed
+- (2026-12-23) F1 did nothing in the list on the left of the Options dialog.  On one of our pages it now opens that page's section of the user guide, and on DDevExtensions or one of its groups the section about changing settings.
+
 ## [4.3.3-beta] - 2026-12-23
 
 ### Added
