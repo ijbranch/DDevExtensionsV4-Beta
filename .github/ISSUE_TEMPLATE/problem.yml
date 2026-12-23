@@ -11,7 +11,7 @@ body:
     attributes:
       label: DDevExtensions version
       description: From Tools > DDevExtensions > About, with the build number.
-      placeholder: 4.0.0.0 Beta
+      placeholder: 4.4.7.47 Beta
     validations:
       required: true
   - type: dropdown
@@ -19,6 +19,7 @@ body:
     attributes:
       label: Which IDE?
       options:
+        - Please choose
         - 32-bit
         - 64-bit
         - Both
