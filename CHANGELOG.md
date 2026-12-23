@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [4.4.7-beta] - 2026-12-23
 
+### Changed
+- (2026-12-23) User Guide: the troubleshooting section explains the access violation that Delphi itself could show when the 64-bit IDE closed.
+
 ### Fixed
 - (2026-12-23) 64-bit IDE: closing it while the Tool Palette icons were still loading could sometimes end in an access violation.  This is a fault in the IDE itself; DDevExtensions now works around it.
 
