@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [4.4.7-beta] - 2026-12-23
 
 ### Changed
+- (2026-12-23) User Guide: the picture of the DDevExtensions menu is up to date and shows User Guide.
 - (2026-12-23) User Guide: the troubleshooting section explains the access violation that Delphi itself could show when the 64-bit IDE closed.
 
 ### Fixed
