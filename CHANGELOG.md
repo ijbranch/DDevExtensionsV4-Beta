@@ -4,6 +4,17 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.4-beta] - 2026-12-23
+
+### Fixed
+- (2026-12-23) Dependency Viewer: an apostrophe in a multi-line string no longer hides the uses clauses after it.  Code Quality Analyser: a text with "..." in it is no longer taken for a file path.
+- (2026-12-23) Decirculariser: it tells you how many files it could not read.  Dead Code Detector: it reads the include files of the project file, and says that code only another project uses is listed too.
+- (2026-12-23) DFM/PAS Consistency Checker: no more false "Missing in PAS" rows for a form class written once for each {$IFDEF} branch.
+- (2026-12-23) Watch Property Groups: when you edit the group on show, its values follow at once.
+- (2026-12-23) Visual Forms: the one-row and fixed layouts have a sideways scroll bar and keep their place, and right-clicking a form in the designer no longer loads other forms.
+- (2026-12-23) Console: the Command Prompt works when you have set a prompt of your own in Windows; Run in Console said it was busy every time.
+- (2026-12-23) Code Style Checker: changing a filter or the sort order no longer freezes the IDE when there are thousands of results.  It also checks names it used to skip, and no longer reports constants and parameters as types or fields.
+
 ## [4.4.3-beta] - 2026-12-23
 
 ### Fixed
