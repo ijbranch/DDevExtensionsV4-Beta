@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.7-beta] - 2026-12-23
+
+### Fixed
+- (2026-12-23) 64-bit IDE: closing it while the Tool Palette icons were still loading could sometimes end in an access violation.  This is a fault in the IDE itself; DDevExtensions now works around it.
+
 ## [4.4.6-beta] - 2026-12-23
 
 ### Fixed
