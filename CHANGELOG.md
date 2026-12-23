@@ -4,6 +4,16 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.8-beta] - 2026-12-24
+
+### Fixed
+- (2026-12-24) Unused Unit Detector: a unit needed only for the values of an unnamed enumeration is no longer reported as unused.
+- (2026-12-24) IDE Path Sorter: a backup you create yourself is marked "(kept)" and stays until you delete it.  Backups you made with an earlier version can still be replaced by newer automatic ones.
+- (2026-12-24) Compile Backup: when the disk is full, the last good copy is kept instead of being replaced by an incomplete one.
+- (2026-12-24) Set Versioninfo: a text with a semicolon is refused with a message, because Delphi would cut it off there.  Before, it damaged the version details.
+- (2026-12-24) Start Parameters: a personal settings file that holds only your comments is no longer deleted.
+- (2026-12-24) Start Parameters: choosing an entry no longer empties an entry or macro that is incomplete, such as one with no name.  It is kept as you typed it.
+
 ## [4.4.7-beta] - 2026-12-23
 
 ### Changed
