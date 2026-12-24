@@ -45,9 +45,8 @@ greyed out in the 64-bit IDE:
 
 - **Building:** Compile Progress ( the progress bar ), Release Compiler Unit Cache, Switch Project for File and Show
   Project for Active File.
-- **Finding things:** the Find Unit / Use Unit dialog, Replace Open File At Cursor and Show All Inheritable Modules.
-- **Debugging:** Don't break when starting spawned processes, and the Ctrl+F1 confirmation.  The Start Parameters list is
-  shown in the 64-bit IDE, but the program does not get the parameters you chose.
+- **Finding things:** Replace Open File At Cursor.
+- **Debugging:** Don't break when starting spawned processes, and the Ctrl+F1 confirmation.
 - **Other:** the editor tab double-click action, Disable alpha-sort class completion, the Reload Changed Files window, and
   closing Delphi at once with Ctrl.
 
