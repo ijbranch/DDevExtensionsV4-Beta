@@ -97,7 +97,8 @@ Please [report it here](https://github.com/ijbranch/DDevExtensionsV4-Beta/issues
 - **The DelphiPraxis fork** ( https://github.com/DelphiPraxis/DDevExtensions ) and everyone who contributed to either:
   TetzkatLipHoka, Bart Coppens, Sven Harazim, Fred Schetterer, Stefan Glienke, cmgeuze, baka0815, kalwados, Hiroyuki Hori,
   Zane Duffield, Oliver Rick, Michael Koch and Joshua Gardner.
-- **Jeremy North** ( JED Software ) wrote XE Plus Pack and Plus Pack.  Many of V4's new features come from them, among them
+- **Jeremy North** ( JED Software ) wrote XE Plus Pack, and **Dave Nottage** ( Delphi Worlds ) began Plus Pack, which set
+  out to bring it to Delphi 13.  Many of V4's new features come from them, among them
   Activate Project, File Actions, Smart Desktop, Visual Forms, Console, Code Template Wizard, Watch Property Groups,
   Bookmark Guide, Action Hints, Debug Visualizer Wizard, Form Mouse Scroll, Export Options and Structure View collapse.
 - **Petr Vones and the JEDI Code Library contributors**: import hooking, from `JclPeImage.pas`.
@@ -112,9 +113,10 @@ Please [report it here](https://github.com/ijbranch/DDevExtensionsV4-Beta/issues
 DDevExtensions is under the Mozilla Public License 2.0, in [LICENSE](LICENSE).  The parts from the JEDI Code Library and
 mrExperts are under the Mozilla Public License 1.1, in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-Up to 4.4.15 two parts were the work of Jeremy North ( JED Software ), his copyright and **not** under the Mozilla
-licence: the timer and the dockable window base that some of the tools use.  From 4.4.16 both are written anew by us, and
-no code of his is in the plug-in; the features that came from his ideas are credited above.
+Up to 4.4.15 two parts came from Plus Pack and were **not** under the Mozilla licence: the timer and the dockable window
+base that some of the tools use.  From 4.4.16 both are written anew by us.  ( Corrected 2026-12-24: this page named
+Jeremy North as their author.  Plus Pack's own files name Delphi Worlds; we are confirming it with Dave Nottage. )
+The features that came from XE Plus Pack's and Plus Pack's ideas are credited above.
 
 ### Source code
 

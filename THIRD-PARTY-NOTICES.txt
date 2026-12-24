@@ -33,9 +33,10 @@ Licence: Mozilla Public License 1.1, below.
 3. XE Plus Pack and Plus Pack
 -----------------------------
 
-Up to 4.4.15 the timer and the dockable window base that some of the tools use were the work of Jeremy North
-( JED Software ), his copyright and NOT under a Mozilla licence.  From 4.4.16 both are written anew by us, and no code
-of his is in the plug-in.  Many features come from his ideas and are credited in the README.
+Up to 4.4.15 the timer and the dockable window base that some of the tools use came from Plus Pack and were NOT under
+a Mozilla licence.  From 4.4.16 both are written anew by us.  ( Corrected 2026-12-24: this notice named Jeremy North
+as their author.  Plus Pack's own files name Delphi Worlds; we are confirming it with Dave Nottage. )  Many features
+come from the ideas of XE Plus Pack ( Jeremy North, JED Software ) and of Plus Pack, and are credited in the README.
 
 
 Source code of the parts under a Mozilla licence
