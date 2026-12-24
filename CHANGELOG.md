@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.15-beta] - 2026-12-24
+
+### Fixed
+- (2026-12-24) Many smaller faults found in a full review are fixed.  Among them: Parallel Build All no longer builds two projects together that write their compiled units into the same folders, and waits when Windows is short of threads; Use Unit and the Uses Clause Manager keep comments and unit scope names right; the Decirculariser no longer offers to remove an entry that a form still needs; Run in Console refuses a path that the Command Prompt would change; the IDE no longer waits for a library folder on a server that is switched off.
+
 ## [4.4.14-beta] - 2026-12-24
 
 ### Fixed
