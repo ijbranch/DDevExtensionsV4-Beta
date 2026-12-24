@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.14-beta] - 2026-12-24
+
+### Fixed
+- (2026-12-24) Ten smaller faults: the Path Compactor keeps the variables a failed undo still needs, and Remove Unused names files it could not read; Use Unit keeps a moved unit's path; Execute as Admin refuses a batch file whose path has more than one percent sign; importing settings stops before changing anything when the backup history is damaged; File Cleaner sends .ddp files to the Recycle Bin; the installer reports a refused uninstall and keeps the old file when a copy fails; Set Versioninfo says when an increment changed nothing; Add to Ignore List takes every selected row; the Code Template Wizard explains settings it cannot save.
+
 ## [4.4.13-beta] - 2026-12-24
 
 ### Fixed
