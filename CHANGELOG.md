@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.11-beta] - 2026-12-24
+
+### Fixed
+- (2026-12-24) The Empty Event Handler Detector no longer lists handlers that must stay, and finds more of those that can go.  Double-clicking a result of a code check opens the right line after you have edited the unit.  External Mod Monitor accepts file types without the dot.  The Code Quality Analyser no longer reports interface variables, the Code Style Checker finds long methods that contain an anonymous method, and the Dependency Viewer and the DFM/PAS Consistency Checker no longer show a misleading result during or after a stopped scan.
+
 ## [4.4.10-beta] - 2026-12-24
 
 ### Fixed
