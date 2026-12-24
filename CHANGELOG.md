@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.16-beta] - 2026-12-24
+
+### Changed
+- (2026-12-24) The timer and the dockable window base under Console, Visual Forms, Watch Property Groups and the Structure View collapse are written anew.  Nothing should look or work differently; tell us if one of those windows does.
+
 ## [4.4.15-beta] - 2026-12-24
 
 ### Fixed
