@@ -33,8 +33,9 @@ Licence: Mozilla Public License 1.1, below.
 3. XE Plus Pack and Plus Pack
 -----------------------------
 
-The timer and the dockable window base that some of the tools use are the work of Jeremy North ( JED Software ), remain
-his copyright and are NOT under a Mozilla licence.
+Up to 4.4.15 the timer and the dockable window base that some of the tools use were the work of Jeremy North
+( JED Software ), his copyright and NOT under a Mozilla licence.  From 4.4.16 both are written anew by us, and no code
+of his is in the plug-in.  Many features come from his ideas and are credited in the README.
 
 
 Source code of the parts under a Mozilla licence

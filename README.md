@@ -112,8 +112,9 @@ Please [report it here](https://github.com/ijbranch/DDevExtensionsV4-Beta/issues
 DDevExtensions is under the Mozilla Public License 2.0, in [LICENSE](LICENSE).  The parts from the JEDI Code Library and
 mrExperts are under the Mozilla Public License 1.1, in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-Two parts are the work of Jeremy North ( JED Software ), remain his copyright and are **not** under the Mozilla licence:
-the timer and the dockable window base that some of the tools use.
+Up to 4.4.15 two parts were the work of Jeremy North ( JED Software ), his copyright and **not** under the Mozilla
+licence: the timer and the dockable window base that some of the tools use.  From 4.4.16 both are written anew by us, and
+no code of his is in the plug-in; the features that came from his ideas are credited above.
 
 ### Source code
 
