@@ -4,6 +4,16 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.17-beta] - 2026-12-24
+
+### Changed
+- (2026-12-24) The credits name Dave Nottage ( Delphi Worlds ) for Plus Pack, to be confirmed with him, and Jeremy North ( JED Software ) for XE Plus Pack.
+- (2026-12-24) The Debug Visualizer Wizard writes new source code for the visualizers it makes, and the Code Template Wizard's messages say what to do.
+- (2026-12-24) Window Size Guides start with a new list of 17 desktop sizes, up to 3840 x 2160, and new colours.  A list you have already saved stays as it is.
+
+### Fixed
+- (2026-12-24) Visual Forms: Inherit from this Form could add the new form to another project when a different project became active at that moment.
+
 ## [4.4.16-beta] - 2026-12-24
 
 ### Changed
