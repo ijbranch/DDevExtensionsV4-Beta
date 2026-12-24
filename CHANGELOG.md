@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.13-beta] - 2026-12-24
+
+### Fixed
+- (2026-12-24) Watch Property Groups reads its values again when you change one in Evaluate/Modify, and when you make another paused program current.  In the 32-bit IDE, the first run after you repair a broken .params file uses your stored choice again.
+
 ## [4.4.12-beta] - 2026-12-24
 
 ### Fixed
