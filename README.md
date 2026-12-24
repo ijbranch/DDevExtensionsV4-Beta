@@ -1,5 +1,9 @@
 # DDevExtensions V4 Beta
 
+> **The formal release of version 4, including its source code, is expected on 31 December 2026 ( UTC+11 ).**
+> 4.5.17 Beta is the last beta planned here.  The fixes made since then will come with the release, and this page will
+> say where to get it.  Please keep reporting what you find in the meantime.
+
 > **There is NO source code here at the moment.**  This repository offers only the compiled plug-in ( DLLs ), its installer
 > ( EXE ) and the user guide as a Windows help file.  The "Source code" archives on the release page are added by GitHub itself and hold only
 > these pages.  See [Source code](#source-code).
@@ -119,7 +123,7 @@ The features that came from XE Plus Pack's and Plus Pack's ideas are credited ab
 
 ### Source code
 
-The source of version 4 is not published at the moment.
+The source of version 4 is not published at the moment.  It is expected with the formal release on 31 December 2026.
 
 The source of every file covered by the Mozilla licences is available free of charge: open an issue in this repository
 asking for it.  The complete source of version 3 is at https://github.com/ijbranch/DDevExtensionsV3.
