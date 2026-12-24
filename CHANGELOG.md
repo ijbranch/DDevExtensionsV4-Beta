@@ -4,6 +4,11 @@ What changed in each beta of DDevExtensions 4, for the people who use it.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.5.17-beta] - 2026-12-24
+
+### Added
+- (2026-12-24) Three features that worked only in the 32-bit Delphi now work in the 64-bit one too: the Use Unit / Find Unit window, the parameters you choose in the Start Parameters toolbar, and Show All Inheritable Modules, which adds the frames of the other projects in the group to the Tool Palette's Frames list. Also fixed: an error that could appear as 64-bit Delphi closed while the Welcome page was loading its news.
+
 ## [4.4.17-beta] - 2026-12-24
 
 ### Changed
